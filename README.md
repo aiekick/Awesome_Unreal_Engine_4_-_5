@@ -170,7 +170,7 @@
 * [VaRest](https://github.com/ufna/VaRest)
 
 ## Tools :
-* [Almighty GLB to FBX Converter (free browser GLB/OBJ/VRM to binary FBX 7.4 with embedded PBR textures, skeleton and animations)](https://almighty.you/glb-to-fbx)
+* [Almighty UE4/UE5 GLB & FBX Converter + Import Guide (free local browser GLB/OBJ/VRM to binary FBX 7.4 with embedded PBR textures, 100cm scale, skeletons, blend shapes & animations)](https://almighty.you/guides/import-glb-fbx-unreal-engine)
 * [Binary Builder](https://github.com/ryanjon2040/UE4-Binary-Builder)
 * [Houdini plugin V2](https://github.com/sideeffects/HoudiniEngineForUnreal-v2)
 * [Unreal ImGui Tools](shttps://github.com/nakdeyes/UnrealImGuiTools)
