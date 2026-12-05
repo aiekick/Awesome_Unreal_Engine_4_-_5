@@ -82,6 +82,7 @@
 * [Dear ImGui](https://github.com/segross/UnrealImGui)
 * [Loading Screen](https://github.com/ue4plugins/LoadingScreen)
 * [Noesis Gui](https://github.com/Noesis/UE4Plugin)
+* [UMG Outliner](https://github.com/ichenpipi/UMGOutliner)
 * [VaQuole UI](https://github.com/ufna/VaQuoleUI)
 
 ## HMI :
